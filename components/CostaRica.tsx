@@ -34,7 +34,7 @@ export const CostaRica: React.FC<CostaRicaProps> = ({ t, preparation, ui, lang, 
           <span className="text-pacha-gold text-sm md:text-base font-bold tracking-[0.3em] uppercase mb-4 block animate-fade-in drop-shadow-md">
             {t.subtitle}
           </span>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 font-serif drop-shadow-xl">
+          <h1 className="text-3xl md:text-5xl font-bold text-white mb-6 font-serif drop-shadow-xl">
             {t.title}
           </h1>
           <p className="text-lg md:text-xl text-white/95 max-w-3xl mx-auto font-light leading-relaxed drop-shadow-md">
@@ -74,7 +74,7 @@ export const CostaRica: React.FC<CostaRicaProps> = ({ t, preparation, ui, lang, 
             <div className="lg:col-span-1">
                 <div className="lg:sticky lg:top-32 space-y-8">
                     <div className="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-pacha-gold">
-                        <h3 className="font-serif font-bold text-2xl text-pacha-earth mb-6">{ui.eventDetails}</h3>
+                        <h3 className="font-serif font-bold text-xl text-pacha-earth mb-6">{ui.eventDetails}</h3>
                         
                         <div className="space-y-6">
                             <div className="flex items-start gap-4">
@@ -143,7 +143,7 @@ export const CostaRica: React.FC<CostaRicaProps> = ({ t, preparation, ui, lang, 
                     {/* Packages / Options Card */}
                     {t.packages && (
                         <div className="bg-pacha-leaf/10 p-8 rounded-2xl border border-pacha-leaf/20">
-                            <h3 className="font-serif font-bold text-xl text-pacha-earth mb-4">{t.packages.title}</h3>
+                            <h3 className="font-serif font-bold text-lg text-pacha-earth mb-4">{t.packages.title}</h3>
                             <ul className="space-y-3">
                                 {t.packages.items.map((item, idx) => (
                                     <li key={idx} className="flex items-start gap-3">
@@ -172,7 +172,7 @@ export const CostaRica: React.FC<CostaRicaProps> = ({ t, preparation, ui, lang, 
                 <div className="bg-white p-8 rounded-xl border-l-4 border-pacha-leaf shadow-sm flex gap-4 items-start">
                     <Eye className="w-8 h-8 text-pacha-leaf flex-shrink-0 mt-1" />
                     <div>
-                        <h4 className="font-serif font-bold text-xl text-pacha-earth mb-2">{t.visionTitle}</h4>
+                        <h4 className="font-serif font-bold text-lg text-pacha-earth mb-2">{t.visionTitle}</h4>
                         <p className="text-gray-600 italic">
                             {t.visionText}
                         </p>
@@ -181,7 +181,7 @@ export const CostaRica: React.FC<CostaRicaProps> = ({ t, preparation, ui, lang, 
 
                 {/* Itinerary Section */}
                 <div className="space-y-12">
-                    <h3 className="text-3xl font-serif font-bold text-pacha-earth border-b-2 border-pacha-gold inline-block pb-2">
+                    <h3 className="text-2xl font-serif font-bold text-pacha-earth border-b-2 border-pacha-gold inline-block pb-2">
                         {ui.dailyJourney || 'Daily Journey'}
                     </h3>
                     
@@ -246,7 +246,7 @@ export const CostaRica: React.FC<CostaRicaProps> = ({ t, preparation, ui, lang, 
                                                     <span className="text-pacha-gold font-bold uppercase tracking-widest text-xs mb-1 block">
                                                         {day.day}
                                                     </span>
-                                                    <h4 className="text-xl font-serif font-bold text-pacha-earth mb-3">
+                                                    <h4 className="text-lg font-serif font-bold text-pacha-earth mb-3">
                                                         {day.title}
                                                     </h4>
                                                     <div className="text-gray-600 text-sm leading-relaxed">

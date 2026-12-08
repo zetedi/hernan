@@ -22,7 +22,7 @@ export const Footer: React.FC<FooterProps> = ({ data }) => {
                 <Logo className="w-full h-full" />
               </div>
               <div className="flex flex-col">
-                <span className="font-serif font-bold text-xl tracking-wider uppercase">Hernan</span>
+                <span className="font-serif font-bold text-lg tracking-wider uppercase">Hernan</span>
                 <span className="text-pacha-gold text-xs tracking-[0.2em] uppercase">Raíces Quechua</span>
               </div>
             </Link>

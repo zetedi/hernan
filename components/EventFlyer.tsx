@@ -163,7 +163,7 @@ export const EventFlyer: React.FC<EventFlyerProps> = ({ t, flyerT, contact, foot
 
                 {/* Main Title Area */}
                 <div className={`mt-auto px-4 md:px-8 pt-2 pb-2 text-center ${isJuchuy ? 'mb-1' : ''}`}>
-                    <h1 className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold text-white mb-2 leading-tight drop-shadow-[0_4px_3px_rgba(0,0,0,0.9)]">
+                    <h1 className="text-2xl md:text-4xl lg:text-5xl font-serif font-bold text-white mb-2 leading-tight drop-shadow-[0_4px_3px_rgba(0,0,0,0.9)]">
                         {renderTitle()}
                     </h1>
                     <div className="w-12 md:w-16 h-0.5 bg-pacha-gold mx-auto my-2 shadow-lg"></div>
@@ -264,7 +264,7 @@ export const EventFlyer: React.FC<EventFlyerProps> = ({ t, flyerT, contact, foot
                     
                     <div className="flex flex-row justify-between items-center max-w-5xl mx-auto relative z-10 gap-2">
                         <div className="text-left flex-shrink-0">
-                            <h4 className="font-serif text-sm md:text-2xl lg:text-3xl text-pacha-gold mb-0.5 md:mb-1 leading-tight">{flyerT.reserve}</h4>
+                            <h4 className="font-serif text-sm md:text-xl lg:text-2xl text-pacha-gold mb-0.5 md:mb-1 leading-tight">{flyerT.reserve}</h4>
                             <p className="text-gray-400 text-[7px] md:text-xs uppercase tracking-wider">{flyerT.limited}</p>
                         </div>
                         <div className="text-right space-y-0.5 md:space-y-1 min-w-0">

@@ -15,7 +15,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ t }) => {
         <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-pacha-earth/10 rounded-full blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <h2 className="text-3xl md:text-4xl font-serif font-bold text-pacha-earth mb-16 text-center">
+        <h2 className="text-2xl md:text-3xl font-serif font-bold text-pacha-earth mb-16 text-center">
           {t.title}
         </h2>
 

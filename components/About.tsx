@@ -23,7 +23,7 @@ export const About: React.FC<AboutProps> = ({ t }) => {
             <span className="text-pacha-leaf font-bold tracking-widest uppercase text-sm mb-2 block animate-fade-in">
                 {t.subtitle}
             </span>
-            <h2 className="text-4xl md:text-6xl font-serif font-bold text-white drop-shadow-lg">
+            <h2 className="text-3xl md:text-5xl font-serif font-bold text-white drop-shadow-lg">
                 {t.title}
             </h2>
             <div className="w-24 h-1 bg-pacha-gold mx-auto mt-6"></div>

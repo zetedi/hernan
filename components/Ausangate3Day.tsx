@@ -31,7 +31,7 @@ export const Ausangate3Day: React.FC<Ausangate3DayProps> = ({ t, preparation, ui
           <span className="text-pacha-gold text-sm md:text-base font-bold tracking-[0.3em] uppercase mb-4 block animate-fade-in">
             {t.subtitle}
           </span>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 font-serif drop-shadow-xl">
+          <h1 className="text-3xl md:text-5xl font-bold text-white mb-6 font-serif drop-shadow-xl">
             {t.title}
           </h1>
           <div className="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto font-light leading-relaxed mb-8 drop-shadow-md">
@@ -44,7 +44,7 @@ export const Ausangate3Day: React.FC<Ausangate3DayProps> = ({ t, preparation, ui
           {/* Inquiry Prompt */}
           <div className="max-w-2xl mx-auto mb-10 animate-fade-in-up">
             <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 shadow-xl">
-              <p className="text-pacha-gold font-serif italic text-xl mb-4 leading-relaxed">
+              <p className="text-pacha-gold font-serif italic text-lg mb-4 leading-relaxed">
                 {t.inquiryPrompt}
               </p>
               <div className="flex flex-wrap justify-center gap-6 text-xs font-bold uppercase tracking-[0.2em] text-white/70">
@@ -86,7 +86,7 @@ export const Ausangate3Day: React.FC<Ausangate3DayProps> = ({ t, preparation, ui
         <div className="bg-pacha-leaf/20 border-y border-pacha-leaf/30 py-8">
             <div className="max-w-4xl mx-auto px-4 flex items-center justify-center gap-4 text-center">
                 <Camera className="w-8 h-8 text-pacha-gold shrink-0" />
-                <span className="text-white text-lg font-serif italic tracking-wide">
+                <span className="text-white text-base font-serif italic tracking-wide">
                     {t.details.bonus}
                 </span>
             </div>
@@ -147,7 +147,7 @@ export const Ausangate3Day: React.FC<Ausangate3DayProps> = ({ t, preparation, ui
                     <span className="text-pacha-gold font-bold uppercase tracking-wider text-sm mb-2 block">
                       {day.day}
                     </span>
-                    <h3 className="text-xl font-serif font-bold text-white mb-3">
+                    <h3 className="text-lg font-serif font-bold text-white mb-3">
                       {day.title}
                     </h3>
                     <div className="text-gray-300 font-light leading-relaxed">
@@ -182,7 +182,7 @@ export const Ausangate3Day: React.FC<Ausangate3DayProps> = ({ t, preparation, ui
       <div className="bg-pacha-leaf/10 py-20 text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Calendar className="w-16 h-16 text-pacha-gold mx-auto mb-6 opacity-80" />
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-8">
+          <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-8">
             {t.cta}
           </h2>
           <Link 

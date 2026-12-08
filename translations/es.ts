@@ -33,7 +33,7 @@ export const esTranslations: TranslationData = {
       print: "Imprimir / Guardar PDF",
       oneDayPossible: "Posible unirse por un día"
     },
-    nav: { home: "Inicio", about: "La Familia", services: "Ceremonies", gallery: "Galería", contact: "Contacto", faq: "Ayuda / FAQ" },
+    nav: { home: "Inicio", about: "La Familia", services: "Ceremonias", gallery: "Galería", contact: "Contacto", faq: "Ayuda / FAQ" },
     hero: {
       title: "Medicina Sagrada de los Andes",
       subtitle: "Reconecta con la Pachamama a través de ceremonias tradicionales de Wachuma en el Valle Sagrado.",
@@ -390,7 +390,7 @@ export const esTranslations: TranslationData = {
             items: [
               { label: "Inicio", href: "/" },
               { label: "La Familia", href: "/about" },
-              { label: "Ceremonies", href: "/services" },
+              { label: "Ceremonias", href: "/services" },
               { label: "Galería", href: "/gallery" },
               { label: "Contacto", href: "/contact" }
             ]

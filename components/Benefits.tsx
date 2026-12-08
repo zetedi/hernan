@@ -18,7 +18,7 @@ export const Benefits: React.FC<BenefitsProps> = ({ t }) => {
             {t.subtitle}
             <span className="hidden h-px w-10 bg-pacha-leaf/50 sm:block" />
           </span>
-          <h2 className="font-serif text-5xl font-bold leading-none text-pacha-earth md:text-6xl">
+          <h2 className="font-serif text-4xl font-bold leading-[1.1] text-pacha-earth md:text-5xl">
             {t.title}
           </h2>
         </div>
@@ -31,7 +31,7 @@ export const Benefits: React.FC<BenefitsProps> = ({ t }) => {
                 <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-full border border-pacha-gold/50 bg-white/60 transition-all duration-500 group-hover:border-pacha-gold group-hover:bg-white group-hover:shadow-lg">
                   <Icon className="h-7 w-7 text-pacha-earth transition-colors duration-500 group-hover:text-pacha-gold" strokeWidth={1.5} />
                 </div>
-                <h3 className="mb-3 font-serif text-3xl font-bold leading-tight text-pacha-stone">
+                <h3 className="mb-3 font-serif text-2xl font-bold leading-tight text-pacha-stone">
                   {item.title}
                 </h3>
                 <p className="max-w-xs leading-relaxed text-pacha-earth/80">

@@ -28,7 +28,7 @@ export const FAQ: React.FC<FAQProps> = ({ t }) => {
           <span className="text-pacha-gold text-sm md:text-base font-bold tracking-[0.3em] uppercase mb-4 block animate-fade-in">
             {t.subtitle}
           </span>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 font-serif drop-shadow-lg">
+          <h1 className="text-3xl md:text-5xl font-bold text-white mb-6 font-serif drop-shadow-lg">
             {t.title}
           </h1>
         </div>
@@ -42,7 +42,7 @@ export const FAQ: React.FC<FAQProps> = ({ t }) => {
                 <div key={idx} className="bg-white p-8 rounded-2xl shadow-md border-t-4 border-pacha-gold">
                     <div className="flex items-center gap-3 mb-6">
                         <BookOpen className="text-pacha-leaf w-6 h-6" />
-                        <h2 className="text-2xl md:text-3xl font-serif font-bold text-pacha-earth">
+                        <h2 className="text-xl md:text-2xl font-serif font-bold text-pacha-earth">
                             {article.title}
                         </h2>
                     </div>
@@ -59,7 +59,7 @@ export const FAQ: React.FC<FAQProps> = ({ t }) => {
         <div className="max-w-3xl mx-auto">
             <div className="flex items-center justify-center gap-3 mb-10">
                 <HelpCircle className="text-pacha-gold w-8 h-8" />
-                <h2 className="text-3xl md:text-4xl font-serif font-bold text-pacha-earth text-center">
+                <h2 className="text-2xl md:text-3xl font-serif font-bold text-pacha-earth text-center">
                     {t.questionsTitle}
                 </h2>
             </div>

@@ -46,7 +46,7 @@ export const AusangateFlyer: React.FC<FlyerProps> = ({ t, contact, footer }) => 
 
                 {/* Main Title Area */}
                 <div className="mt-auto px-12 pt-4 pb-4 text-center">
-                    <h1 className="text-5xl md:text-6xl font-serif font-bold text-pacha-earth mb-2 leading-tight">
+                    <h1 className="text-4xl md:text-5xl font-serif font-bold text-pacha-earth mb-2 leading-tight">
                         {t.title}
                     </h1>
                     <div className="w-32 h-1 bg-pacha-gold mx-auto my-6"></div>
@@ -75,19 +75,19 @@ export const AusangateFlyer: React.FC<FlyerProps> = ({ t, contact, footer }) => 
                             <ul className="space-y-3">
                                 <li className="flex items-center gap-3">
                                     <span className="text-pacha-leaf text-xl">✤</span>
-                                    <span className="font-serif text-lg text-pacha-stone font-bold">3 Wachuma Ceremonies</span>
+                                    <span className="font-serif text-base text-pacha-stone font-bold">3 Wachuma Ceremonies</span>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <span className="text-pacha-leaf text-xl">✤</span>
-                                    <span className="font-serif text-lg text-pacha-stone font-bold">Temazcal & Rapé Rituals</span>
+                                    <span className="font-serif text-base text-pacha-stone font-bold">Temazcal & Rapé Rituals</span>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <span className="text-pacha-leaf text-xl">✤</span>
-                                    <span className="font-serif text-lg text-pacha-stone font-bold">Pacchanta Hot Springs</span>
+                                    <span className="font-serif text-base text-pacha-stone font-bold">Pacchanta Hot Springs</span>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <span className="text-pacha-leaf text-xl">✤</span>
-                                    <span className="font-serif text-lg text-pacha-stone font-bold">Apu Ausangate Hike</span>
+                                    <span className="font-serif text-base text-pacha-stone font-bold">Apu Ausangate Hike</span>
                                 </li>
                             </ul>
                         </div>
@@ -114,7 +114,7 @@ export const AusangateFlyer: React.FC<FlyerProps> = ({ t, contact, footer }) => 
                     
                     <div className="flex justify-between items-center max-w-4xl mx-auto relative z-10">
                         <div className="text-left">
-                            <h4 className="font-serif text-3xl text-pacha-gold mb-1">Reserve Your Spot</h4>
+                            <h4 className="font-serif text-2xl text-pacha-gold mb-1">Reserve Your Spot</h4>
                             <p className="text-gray-400 text-sm uppercase tracking-wider">Limited spaces available</p>
                         </div>
                         <div className="text-right space-y-2">

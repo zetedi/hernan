@@ -31,7 +31,7 @@ export const Retreat2Day: React.FC<Retreat2DayProps> = ({ t, ui, lang, contactPh
           <span className="text-pacha-gold text-sm md:text-base font-bold tracking-[0.3em] uppercase mb-4 block animate-fade-in">
             {content.subtitle}
           </span>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 font-serif drop-shadow-lg">
+          <h1 className="text-3xl md:text-5xl font-bold text-white mb-6 font-serif drop-shadow-lg">
             {content.title}
           </h1>
           <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto font-light leading-relaxed">
@@ -70,7 +70,7 @@ export const Retreat2Day: React.FC<Retreat2DayProps> = ({ t, ui, lang, contactPh
                     <Icon size={100} className="text-pacha-leaf" />
                 </div>
                 
-                <h3 className="text-2xl font-serif font-bold text-pacha-earth mb-4 relative z-10">
+                <h3 className="text-xl font-serif font-bold text-pacha-earth mb-4 relative z-10">
                   {day.title}
                 </h3>
                 <p className="text-gray-700 leading-relaxed mb-6 relative z-10">
@@ -92,7 +92,7 @@ export const Retreat2Day: React.FC<Retreat2DayProps> = ({ t, ui, lang, contactPh
         </div>
 
         <div className="mt-16 text-center">
-            <p className="text-xl font-serif text-pacha-earth italic mb-10 max-w-2xl mx-auto">
+            <p className="text-lg font-serif text-pacha-earth italic mb-10 max-w-2xl mx-auto">
                 "{content.conclusion}"
             </p>
             <Link 

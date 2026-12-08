@@ -20,7 +20,7 @@ const WhatsAppIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 const SectionHeading: React.FC<{ children: React.ReactNode; light?: boolean }> = ({ children, light }) => (
   <div className="mb-12 text-center md:mb-16">
-    <h2 className={`font-serif text-5xl font-bold leading-none md:text-6xl ${light ? 'text-white' : 'text-pacha-earth'}`}>
+    <h2 className={`font-serif text-4xl font-bold leading-[1.1] md:text-5xl ${light ? 'text-white' : 'text-pacha-earth'}`}>
       {children}
     </h2>
     <div className="mx-auto mt-6 flex items-center justify-center gap-3">
@@ -59,7 +59,7 @@ export const Yucatan: React.FC<YucatanProps> = ({ t, preparation, ui, contactPho
             {t.subtitle}
             <span className="hidden h-px w-10 bg-pacha-water/60 sm:block" />
           </p>
-          <h1 className="animate-fade-up font-serif text-5xl font-bold leading-[0.95] text-white drop-shadow-xl [animation-delay:120ms] [text-wrap:balance] md:text-7xl">
+          <h1 className="animate-fade-up font-serif text-4xl font-bold leading-[1.1] text-white drop-shadow-xl [animation-delay:120ms] [text-wrap:balance] md:text-6xl">
             {t.title}
           </h1>
           <p className="mx-auto mt-7 max-w-2xl animate-fade-up text-lg font-light leading-relaxed text-white/90 [animation-delay:240ms] md:text-xl">
@@ -93,7 +93,7 @@ export const Yucatan: React.FC<YucatanProps> = ({ t, preparation, ui, contactPho
           {/* Details Card */}
           <aside className="lg:col-span-1">
             <div className="rounded-2xl border border-pacha-earth/10 bg-white p-8 shadow-xl lg:sticky lg:top-32">
-              <h3 className="mb-6 font-serif text-3xl font-bold leading-none text-pacha-earth">{ui.eventDetails}</h3>
+              <h3 className="mb-6 font-serif text-2xl font-bold leading-[1.1] text-pacha-earth">{ui.eventDetails}</h3>
               <dl className="divide-y divide-pacha-earth/10">
                 {details.map(({ icon: Icon, label, value }) => (
                   <div key={label} className="flex items-start gap-4 py-4 first:pt-0">
@@ -128,7 +128,7 @@ export const Yucatan: React.FC<YucatanProps> = ({ t, preparation, ui, contactPho
             ))}
 
             <figure className="mt-12 border-l-2 border-pacha-gold pl-6 md:pl-8">
-              <figcaption className="mb-2 font-serif text-3xl font-bold leading-tight text-pacha-earth">
+              <figcaption className="mb-2 font-serif text-2xl font-bold leading-tight text-pacha-earth">
                 {t.visionTitle}
               </figcaption>
               <blockquote className="text-lg italic leading-relaxed text-pacha-earth/80">
@@ -156,12 +156,12 @@ export const Yucatan: React.FC<YucatanProps> = ({ t, preparation, ui, contactPho
                     className="h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-pacha-stone via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-6 font-serif text-5xl font-bold leading-none text-pacha-water/90">
+                  <span className="absolute bottom-3 left-6 font-serif text-4xl font-bold leading-[1.1] text-pacha-water/90">
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                 </div>
                 <div className="p-6 pt-4 md:p-7 md:pt-4">
-                  <h3 className="mb-3 font-serif text-3xl font-bold leading-tight text-pacha-gold">
+                  <h3 className="mb-3 font-serif text-2xl font-bold leading-tight text-pacha-gold">
                     {item.title}
                   </h3>
                   <p className="leading-relaxed text-white/75">
@@ -197,10 +197,10 @@ export const Yucatan: React.FC<YucatanProps> = ({ t, preparation, ui, contactPho
           <ol className="grid divide-y divide-pacha-earth/10 md:grid-cols-3 md:divide-x md:divide-y-0">
             {t.journey.map((step, idx) => (
               <li key={idx} className="px-2 py-8 text-center md:px-10 md:py-2">
-                <span className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-pacha-gold/60 font-serif text-2xl font-bold text-pacha-earth">
+                <span className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-pacha-gold/60 font-serif text-xl font-bold text-pacha-earth">
                   {idx + 1}
                 </span>
-                <h3 className="mb-3 font-serif text-3xl font-bold leading-tight text-pacha-stone">
+                <h3 className="mb-3 font-serif text-2xl font-bold leading-tight text-pacha-stone">
                   {step.title}
                 </h3>
                 <p className="mx-auto max-w-xs leading-relaxed text-pacha-earth/80">

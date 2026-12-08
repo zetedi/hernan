@@ -85,7 +85,7 @@ export const Gallery: React.FC = () => {
   return (
     <section id="gallery" className="pt-32 pb-20 bg-pacha-stone min-h-screen">
        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-12 text-center">
+        <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-12 text-center">
             Gallery
         </h2>
         {galleryImages.length > 0 ? (

@@ -18,7 +18,7 @@ export const Preparation: React.FC<PreparationProps> = ({ data }) => {
           <span className="text-pacha-gold font-bold tracking-widest uppercase text-sm mb-2 block">
             {data.subtitle}
           </span>
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-pacha-earth mb-6">
+          <h2 className="text-2xl md:text-4xl font-serif font-bold text-pacha-earth mb-6">
             {data.title}
           </h2>
           <p className="text-gray-600 text-lg leading-relaxed max-w-3xl mx-auto">
@@ -30,7 +30,7 @@ export const Preparation: React.FC<PreparationProps> = ({ data }) => {
           
           {/* Diet Section */}
           <div className="bg-pacha-sand/20 rounded-2xl p-8 md:p-10 border border-pacha-leaf/20">
-            <h3 className="text-2xl font-serif font-bold text-pacha-earth mb-4">
+            <h3 className="text-xl font-serif font-bold text-pacha-earth mb-4">
               {data.diet.title}
             </h3>
             {data.diet.description && (
@@ -51,7 +51,7 @@ export const Preparation: React.FC<PreparationProps> = ({ data }) => {
 
           {/* Packing Section */}
           <div className="bg-pacha-earth/5 rounded-2xl p-8 md:p-10 border border-pacha-stone/10">
-            <h3 className="text-2xl font-serif font-bold text-pacha-earth mb-4">
+            <h3 className="text-xl font-serif font-bold text-pacha-earth mb-4">
               {data.packing.title}
             </h3>
             {data.packing.description && (
@@ -69,7 +69,7 @@ export const Preparation: React.FC<PreparationProps> = ({ data }) => {
 
           {/* Suggestions */}
           <div>
-            <h3 className="text-2xl font-serif font-bold text-pacha-earth mb-6 text-center">
+            <h3 className="text-xl font-serif font-bold text-pacha-earth mb-6 text-center">
               {data.suggestions.title}
             </h3>
             {data.suggestions.description && (
@@ -95,7 +95,7 @@ export const Preparation: React.FC<PreparationProps> = ({ data }) => {
           <div className="bg-red-50 border border-red-100 rounded-2xl p-8 md:p-10">
              <div className="flex items-center gap-3 mb-6">
                 <AlertCircle className="text-red-800 w-8 h-8" />
-                <h3 className="text-2xl font-serif font-bold text-red-900">
+                <h3 className="text-xl font-serif font-bold text-red-900">
                     {data.risks.title}
                 </h3>
              </div>

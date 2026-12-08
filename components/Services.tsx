@@ -20,7 +20,7 @@ export const Services: React.FC<ServicesProps> = ({ t, ui, lang }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-pacha-gold mb-4">
+          <h2 className="text-2xl md:text-4xl font-serif font-bold text-pacha-gold mb-4">
             {t.title}
           </h2>
           <div className="w-24 h-1 bg-pacha-leaf mx-auto"></div>
@@ -43,7 +43,7 @@ export const Services: React.FC<ServicesProps> = ({ t, ui, lang }) => {
                    <Waves />
                    <span className="font-bold tracking-widest uppercase text-sm">{ui.featuredExperience}</span>
                 </div>
-                <h3 className="text-3xl md:text-4xl font-serif font-bold text-white mb-4">
+                <h3 className="text-2xl md:text-3xl font-serif font-bold text-white mb-4">
                   {t.ausangateCta.title}
                 </h3>
                 <p className="text-gray-200 text-lg max-w-2xl">
@@ -120,7 +120,7 @@ export const Services: React.FC<ServicesProps> = ({ t, ui, lang }) => {
                     <div className="w-12 h-12 bg-pacha-stone rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 border border-pacha-gold/20 shrink-0">
                     <Icon className="text-pacha-gold w-6 h-6" />
                     </div>
-                    <h3 className="text-xl font-serif font-bold mb-3 text-gray-100 group-hover:text-pacha-gold transition-colors">
+                    <h3 className="text-lg font-serif font-bold mb-3 text-gray-100 group-hover:text-pacha-gold transition-colors">
                     {item.title}
                     </h3>
                     <p className="text-gray-400 text-sm mb-6 leading-relaxed flex-grow">

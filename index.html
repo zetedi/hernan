@@ -5,10 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hernan Raíces Quechua - Sacred Medicine</title>
     <meta name="description" content="Traditional Andean healing and Wachuma ceremonies in the Sacred Valley." />
+
+    <!-- Open Graph / social sharing preview.
+         og:url is left out on purpose: every route serves this file, so a fixed URL would point all shared links at the home page. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hernan Raíces Quechua" />
+    <meta property="og:title" content="Hernan Raíces Quechua · Sacred Medicine of the Andes" />
+    <meta property="og:description" content="Traditional Wachuma (San Pedro) ceremonies and retreats with Hernan Ccolque, Quechua Wachumero, in the Sacred Valley of Peru." />
+    <meta property="og:image" content="https://hernan-wachuma.com/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A thatched Andean hut and alpacas beneath the snow peak of Ausangate, with the words Sacred Medicine of the Andes" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_PE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hernan Raíces Quechua · Sacred Medicine of the Andes" />
+    <meta name="twitter:description" content="Traditional Wachuma (San Pedro) ceremonies and retreats with Hernan Ccolque, Quechua Wachumero, in the Sacred Valley of Peru." />
+    <meta name="twitter:image" content="https://hernan-wachuma.com/og.jpg" />
+
     <!-- Favicon: Cactus Emoji -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌵</text></svg>">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Kelly+Slab&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <script src="https://lifeseed.online/embed.js" async></script>
     <script>
       tailwind.config = {
@@ -35,7 +56,7 @@
               'fade-in-down': 'fade-in-down 0.3s ease-out both',
             },
             fontFamily: {
-              serif: ['Caveat', 'cursive'],
+              serif: ['"Kelly Slab"', 'Georgia', 'serif'], // Display face: geometric, stone-cut letterforms
               sans: ['Lato', 'sans-serif'],
               cinzel: ['Cinzel', 'serif'],
             }
@@ -47,8 +68,11 @@
       body {
         font-family: 'Lato', sans-serif;
       }
-      h1, h2, h3, h4, h5, h6 {
-        font-family: 'Caveat', cursive;
+      /* Kelly Slab ships in a single weight: never fake a bold or italic for it */
+      .font-serif {
+        font-synthesis: none;
+        word-spacing: -0.12em;
+        text-wrap: balance;
       }
       html {
         -webkit-font-smoothing: antialiased;

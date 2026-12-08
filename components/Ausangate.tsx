@@ -30,7 +30,7 @@ export const Ausangate: React.FC<AusangateProps> = ({ t, ui, lang, contactPhone 
           <span className="text-pacha-gold text-sm md:text-base font-bold tracking-[0.3em] uppercase mb-4 block animate-fade-in">
             {t.subtitle}
           </span>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 font-serif drop-shadow-lg">
+          <h1 className="text-3xl md:text-5xl font-bold text-white mb-6 font-serif drop-shadow-lg">
             {t.title}
           </h1>
           <div className="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto font-light leading-relaxed mb-8">
@@ -43,7 +43,7 @@ export const Ausangate: React.FC<AusangateProps> = ({ t, ui, lang, contactPhone 
           {/* Inquiry Prompt */}
           <div className="max-w-2xl mx-auto mb-10 animate-fade-in-up">
             <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 shadow-xl">
-              <p className="text-pacha-gold font-serif italic text-xl leading-relaxed flex items-center justify-center gap-3">
+              <p className="text-pacha-gold font-serif italic text-lg leading-relaxed flex items-center justify-center gap-3">
                 <Info className="shrink-0" />
                 {t.inquiryPrompt}
               </p>
@@ -124,7 +124,7 @@ export const Ausangate: React.FC<AusangateProps> = ({ t, ui, lang, contactPhone 
                     <span className="text-pacha-gold font-bold uppercase tracking-wider text-sm mb-2 block">
                       {day.day}
                     </span>
-                    <h3 className="text-xl font-serif font-bold text-white mb-3">
+                    <h3 className="text-lg font-serif font-bold text-white mb-3">
                       {day.title}
                     </h3>
                     <div className="text-gray-300 font-light leading-relaxed">
@@ -159,7 +159,7 @@ export const Ausangate: React.FC<AusangateProps> = ({ t, ui, lang, contactPhone 
       <div className="bg-pacha-leaf/10 py-20 text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Calendar className="w-16 h-16 text-pacha-gold mx-auto mb-6 opacity-80" />
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-8">
+          <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-8">
             {t.cta}
           </h2>
           <Link 

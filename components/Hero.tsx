@@ -51,7 +51,7 @@ const TeaserCard: React.FC<TeaserCardProps> = ({ to, image, alt, label, title, m
       <span className="block text-[10px] font-bold uppercase tracking-[0.28em] text-pacha-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
         {label}
       </span>
-      <h3 className="mt-1 font-serif text-3xl font-bold leading-none text-white drop-shadow-lg">
+      <h3 className="mt-1 font-serif text-2xl font-bold leading-[1.1] text-white drop-shadow-lg">
         {title}
       </h3>
       <div className="mt-3 flex items-center justify-between gap-3">
@@ -73,28 +73,30 @@ export const Hero: React.FC<HeroProps> = ({ t, retreatPrice, servicesLabel }) =>
   const y = t.yucatanTeaser;
 
   return (
-    <section id="hero" className="relative flex min-h-screen flex-col justify-center overflow-hidden pt-32 pb-20 md:pt-44 md:pb-28">
-      {/* Background Image - Parallax (Disabled on Mobile) */}
+    <section id="hero" className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-pacha-stone pt-[34svh] pb-20 md:pt-44 md:pb-28">
+      {/* Background Image
+          Mobile: one screen tall and framed on Apu Ausangate, fading into the dark section below.
+          Desktop: covers the whole hero with a parallax effect. */}
       <div
-        className="absolute inset-0 z-0 bg-cover bg-[center_25%] bg-scroll bg-no-repeat md:bg-fixed md:bg-center"
+        className="absolute inset-x-0 top-0 z-0 h-screen bg-cover bg-[80%_center] bg-scroll bg-no-repeat supports-[height:100svh]:h-[100svh] md:inset-0 md:h-auto md:bg-fixed md:bg-center md:supports-[height:100svh]:h-auto"
         style={{ backgroundImage: `url(${IMAGES.hero})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-pacha-stone/75 via-black/35 to-pacha-stone" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(38,32,27,0.65)_0%,rgba(0,0,0,0.08)_14%,rgba(0,0,0,0.2)_30%,rgba(0,0,0,0.55)_46%,rgba(38,32,27,0.88)_72%,#26201B_100%)] md:bg-gradient-to-b md:from-pacha-stone/75 md:via-black/35 md:to-pacha-stone" />
       </div>
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6">
 
         {/* Headline */}
         <header className="mx-auto mb-12 max-w-4xl text-center md:mb-16">
-          <p className="mb-5 flex animate-fade-up items-center justify-center gap-4 text-[11px] font-bold uppercase tracking-[0.2em] text-pacha-gold sm:text-xs sm:tracking-[0.32em]">
+          <p className="mb-5 flex animate-fade-up items-center justify-center gap-4 text-[11px] font-bold uppercase tracking-[0.2em] text-pacha-gold drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] sm:text-xs sm:tracking-[0.32em]">
             <span className="hidden h-px w-10 bg-pacha-gold/60 sm:block" />
             {t.eyebrow}
             <span className="hidden h-px w-10 bg-pacha-gold/60 sm:block" />
           </p>
-          <h1 className="animate-fade-up font-serif text-5xl font-bold leading-[0.95] text-white drop-shadow-lg [animation-delay:120ms] [text-wrap:balance] md:text-7xl">
+          <h1 className="animate-fade-up font-serif text-4xl font-bold leading-[1.1] text-white drop-shadow-lg [animation-delay:120ms] [text-wrap:balance] md:text-6xl">
             {t.title}
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl animate-fade-up text-lg font-light leading-relaxed text-white/85 [animation-delay:240ms] md:text-xl">
+          <p className="mx-auto mt-6 max-w-2xl animate-fade-up text-lg font-light leading-relaxed text-white/90 drop-shadow-[0_1px_3px_rgba(0,0,0,0.7)] [animation-delay:240ms] md:text-xl">
             {t.subtitle}
           </p>
           <div className="mt-9 flex animate-fade-up flex-col items-center justify-center gap-4 [animation-delay:360ms] sm:flex-row">
@@ -133,7 +135,7 @@ export const Hero: React.FC<HeroProps> = ({ t, retreatPrice, servicesLabel }) =>
             <span className="inline-block rounded-full border border-pacha-water/60 bg-black/30 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.28em] text-pacha-water backdrop-blur-sm">
               {y.label}
             </span>
-            <h2 className="mt-4 font-serif text-4xl font-bold leading-none text-white drop-shadow-lg md:text-5xl">
+            <h2 className="mt-4 font-serif text-3xl font-bold leading-[1.1] text-white drop-shadow-lg md:text-4xl">
               {y.title}
             </h2>
             <p className="mt-3 text-base font-light leading-relaxed text-white/85 md:text-lg">

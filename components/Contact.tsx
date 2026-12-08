@@ -22,7 +22,7 @@ export const Contact: React.FC<ContactProps> = ({ t, footerT, ui }) => {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center pt-24 pb-12">
           
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-pacha-gold mb-8">
+          <h2 className="text-2xl md:text-4xl font-serif font-bold text-pacha-gold mb-8">
             {t.title}
           </h2>
           <p className="text-xl text-gray-400 mb-12 font-light max-w-2xl mx-auto">
