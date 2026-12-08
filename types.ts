@@ -134,6 +134,7 @@ export interface UiLabels {
     duration: string;
     service: string;
     dailyJourney: string;
+    dates: string;
 }
 
 export interface FlyerLabels {
@@ -189,10 +190,14 @@ export interface TranslationData {
       title: string;
       date: string;
     };
-    costaRicaTeaser: {
+    eyebrow: string;
+    yucatanTeaser: {
         label: string;
         title: string;
+        description: string;
+        location: string;
         date: string;
+        cta: string;
     };
   };
   benefits: {
@@ -270,6 +275,29 @@ export interface TranslationData {
         title: string;
         items: string[];
     };
+  };
+  yucatan: {
+      title: string;
+      subtitle: string;
+      intro: string;
+      description: string[];
+      details: {
+          location: string;
+          capacity: string;
+          dates: string;
+      };
+      cta: string;
+      visionTitle: string;
+      visionText: string;
+      themeValue: string;
+      landTitle: string;
+      land: { title: string; text: string }[];
+      intentionTitle: string;
+      intention: string[];
+      journeyTitle: string;
+      journey: { title: string; text: string }[];
+      programNote: string;
+      photosLabel: string;
   };
   retreat2Day: {
       title: string;

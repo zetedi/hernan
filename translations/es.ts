@@ -21,7 +21,8 @@ export const esTranslations: TranslationData = {
         viewFlyer: "Ver Folleto",
         duration: "Duración",
         service: "Servicio",
-        dailyJourney: "Jornada Diaria"
+        dailyJourney: "Jornada Diaria",
+        dates: "Fechas"
     },
     flyer: {
       highlights: "Puntos Clave",
@@ -39,7 +40,15 @@ export const esTranslations: TranslationData = {
       cta: "Reservar una Ceremonia",
       retreatTeaser: { label: "Inmersión Sagrada", title: "Retiro de 2 Días", location: "Pisac y Kinsacocha" },
       ausangateTeaser: { label: "Más Cerca del Cielo", title: "Ausangate 3 Días", date: "Fechas Flexibles" },
-      costaRicaTeaser: { label: "Evento Especial", title: "Peregrinaje a Costa Rica", date: "3 Oct - 14 Oct, 2026" }
+      eyebrow: "Hernan Ccolque · Wachumero Quechua",
+      yucatanTeaser: {
+        label: "Nuevo · Encuentro Especial",
+        title: "Yucatán: Los Ríos Subterráneos",
+        description: "Un viaje con Wachuma a los cenotes sagrados de los mayas, donde los ríos ocultos afloran cristalinos.",
+        location: "Yucatán, México",
+        date: "Fechas por anunciar",
+        cta: "Descubre el viaje"
+      }
     },
     benefits: {
       title: "El Poder del Wachuma",
@@ -114,9 +123,9 @@ export const esTranslations: TranslationData = {
         }
       ],
       ausangateCta: { 
-          title: "Costa Rica: Peregrinaje Sagrado", 
-          description: "Inmersión profunda en El Duchí con visitas tribales, caminatas a cascadas y ceremonias especiales en la montaña.", 
-          button: "Ver Peregrinaje" 
+          title: "Yucatán: Los Ríos Subterráneos", 
+          description: "Un encuentro con Wachuma en la tierra de los mayas, junto a los cenotes sagrados donde los ríos ocultos afloran cristalinos.", 
+          button: "Ver el Viaje" 
       }
     },
     ausangate: {
@@ -201,6 +210,41 @@ export const esTranslations: TranslationData = {
             { day: "7 de Oct", title: "Caminata Sagrada a la Cascada", description: "Caminata Sagrada a la cascada en un santuario natural privado que bordea la reserva nacional más grande de Costa Rica. San Gerardo de Rivas." },
             { day: "9 de Oct", title: "Celebración en el Mirador", description: "Celebración Lunar y Caminata Sagrada al mirador en una tierra privada protegida de importancia espiritual guiada por un guardián local. Sendero Gigante, San José de Rivas." }
         ]
+    },
+    yucatan: {
+        title: "Yucatán: Los Ríos Subterráneos",
+        subtitle: "Yucatán, México · Encuentro Especial",
+        intro: "Don Hernan lleva la medicina Wachuma de los Andes a la tierra de los mayas: una península sin ríos en la superficie, donde toda el agua corre en la oscuridad y aflora en cenotes cristalinos. Venimos aquí a encontrarnos con nuestros propios ríos subterráneos.",
+        description: [
+            "Yucatán no se parece a ningún otro lugar de la Tierra. Se puede cruzar entera sin atravesar un solo río. La lluvia se filtra por la piedra caliza y viaja bajo nuestros pies, por una de las mayores redes de cuevas inundadas del planeta.",
+            "Allí donde el techo de una cueva cede, el agua oculta se abre al cielo. Son los cenotes: pozas quietas y luminosas que los mayas veneraron como sagradas y que hasta hoy guardan un silencio profundo.",
+            "En este encuentro, la tradición de alta montaña del Wachuma se une con las aguas de las tierras bajas mayas. Guiados por Hernan, nos sentamos con la medicina junto a estas aguas y escuchamos lo que corre bajo nuestra propia superficie."
+        ],
+        details: { location: "Yucatán, México", capacity: "Grupo pequeño", dates: "Por anunciar" },
+        cta: "Solicitar Invitación",
+        visionTitle: "El Llamado del Agua Oculta",
+        visionText: "Así como los ríos de Yucatán corren sin ser vistos y afloran claros, dentro de cada uno de nosotros hay corrientes, memorias, duelos y dones, que esperan una abertura. El Wachuma es la medicina que les permite subir a la luz.",
+        themeValue: "Nuestros ríos subterráneos",
+        landTitle: "La Historia de la Tierra",
+        land: [
+            { title: "Donde el Cielo Tocó la Tierra", text: "Hace sesenta y seis millones de años un asteroide cayó aquí, cerca de lo que hoy es el pueblo de Chicxulub, en la costa norte. El impacto puso fin a la era de los dinosaurios y abrió el camino a la vida que conocemos, incluida la nuestra. El cráter sigue enterrado bajo la península, y muchos sienten su fuerza en la tierra: un lugar de finales y de poderosos nuevos comienzos." },
+            { title: "Ríos sin Luz del Día", text: "Aquí no hay ríos en la superficie. El agua de lluvia se filtra por la caliza porosa y se reúne en ríos subterráneos que recorren cuevas inundadas, algunas de las más largas de la Tierra, hasta llegar al mar. Casi toda el agua dulce de esta tierra vive bajo el suelo, moviéndose en silencio en la oscuridad." },
+            { title: "Cenotes: Puertas a lo Sagrado", text: "Donde la piedra se derrumba, los ríos subterráneos afloran como cenotes, de la palabra maya ts'onot. Hay miles en la península, y un gran anillo de ellos dibuja el borde enterrado del propio cráter. Para los mayas eran la morada de Chaac, el espíritu de la lluvia, y puertas a Xibalbá, el mundo de abajo. Junto a ellos se levantaron ciudades, y a sus aguas se entregaron oraciones y ofrendas." }
+        ],
+        intentionTitle: "Nuestros Propios Ríos Subterráneos",
+        intention: [
+            "Cada uno de nosotros lleva aguas ocultas: emociones que nunca dejamos salir, las memorias de nuestros ancestros, un saber más hondo que el pensamiento. Casi siempre corren sin ser vistas, y aun así dan forma a todo el paisaje de nuestra vida.",
+            "El Wachuma es una medicina del corazón. En ceremonia, con el cenote a nuestro lado como espejo y maestro, lo que corría en la oscuridad puede aflorar. Como el agua de aquí, muchas veces llega más clara de lo que esperábamos.",
+            "También en los Andes los manantiales, las lagunas y las cuevas se honran como puertas al Ukhu Pacha, el mundo interior. Este viaje es el encuentro de dos antiguas maneras de escuchar el agua."
+        ],
+        journeyTitle: "La Forma del Viaje",
+        journey: [
+            { title: "Llegar", text: "Comenzamos saludando a la tierra, al agua y a los ancestros mayas que las cuidaron, con flores, oración y un círculo de apertura." },
+            { title: "Descender", text: "Una ceremonia diurna de Wachuma guiada por Hernan, cerca del agua quieta de un cenote. Una invitación a ir suavemente hacia adentro." },
+            { title: "Aflorar", text: "Tiempo en el agua, descanso y un círculo de palabra, para que lo recibido pueda llevarse a casa, a la vida diaria." }
+        ],
+        programNote: "Las fechas, el lugar y el programa completo se anunciarán pronto. Escríbenos para ser de los primeros en saberlo.",
+        photosLabel: "Fotos"
     },
     retreat2Day: {
           title: "Retiro de 2 Días",

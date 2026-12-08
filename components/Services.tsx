@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { TranslationData, Language } from '../types';
 import { IMAGES } from '../constants';
-import { Sun, Moon, Sparkles, Mountain, Utensils } from 'lucide-react';
+import { Sun, Moon, Sparkles, Waves, Utensils } from 'lucide-react';
 
 interface ServicesProps {
   t: TranslationData['services'];
@@ -26,12 +26,12 @@ export const Services: React.FC<ServicesProps> = ({ t, ui, lang }) => {
           <div className="w-24 h-1 bg-pacha-leaf mx-auto"></div>
         </div>
 
-        {/* Featured Card - Costa Rica Sacred Pilgrimage */}
+        {/* Featured Card - Yucatán: The Underground Rivers */}
         <div className="relative rounded-xl overflow-hidden group shadow-2xl mb-12 border border-pacha-gold/30">
           {/* Image Background */}
           <img 
-            src={IMAGES.crbg2} 
-            alt="Costa Rica Pilgrimage" 
+            src={IMAGES.cenote1} 
+            alt={t.ausangateCta.title} 
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-70 transition-opacity duration-500 scale-100 group-hover:scale-105 transition-transform"
           />
@@ -40,7 +40,7 @@ export const Services: React.FC<ServicesProps> = ({ t, ui, lang }) => {
           <div className="relative z-20 p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
              <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4 text-pacha-gold">
-                   <Mountain />
+                   <Waves />
                    <span className="font-bold tracking-widest uppercase text-sm">{ui.featuredExperience}</span>
                 </div>
                 <h3 className="text-3xl md:text-4xl font-serif font-bold text-white mb-4">
@@ -51,7 +51,7 @@ export const Services: React.FC<ServicesProps> = ({ t, ui, lang }) => {
                 </p>
              </div>
              <Link 
-               to="/costa-rica-pilgrimage"
+               to="/yucatan"
                className="bg-pacha-gold hover:bg-[#b08d48] text-pacha-stone font-bold py-4 px-10 rounded-full transition-all duration-300 whitespace-nowrap uppercase tracking-widest text-sm shadow-xl"
              >
                {t.ausangateCta.button}

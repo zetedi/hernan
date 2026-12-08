@@ -45,6 +45,10 @@ export const IMAGES = {
   kittel: "/kittel.webp",
   juchuy: "/juchuy.webp",
   maestros: "/maestros.webp",
+  cenote1: "/cenote1.webp",
+  cenote2: "/cenote2.webp",
+  cenote3: "/cenote3.webp",
+  cenote4: "/cenote4.webp",
   gallery: galleryImages
 };
 
@@ -57,3 +61,12 @@ export const CREDITS: Record<string, string> = {
     duchi6: `Photo by <a href="https://unsplash.com/@hdbernd?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener noreferrer" class="underline hover:text-pacha-gold transition-colors">Bernd 📷 Dittrich</a> on <a href="https://unsplash.com/photos/a-waterfall-with-a-man-standing-in-front-of-it-D7rcTJDZEDM?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener noreferrer" class="underline hover:text-pacha-gold transition-colors">Unsplash</a>`,
     duchi7: `Photo by <a href="https://unsplash.com/@ehmoy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener noreferrer" class="underline hover:text-pacha-gold transition-colors">Moisés Vazquez</a> on <a href="https://unsplash.com/photos/green-trees-near-river-under-cloudy-sky-during-daytime-pMYmKvVsCss?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" target="_blank" rel="noopener noreferrer" class="underline hover:text-pacha-gold transition-colors">Unsplash</a>`
 };
+
+// Yucatán cenote photographs — CC BY 2.0, via Wikimedia Commons (attribution required)
+export const YUCATAN_PHOTO_CREDITS: { author: string; title: string; href: string }[] = [
+    { author: "Adam Baker", title: "Cenote Dzitnup", href: "https://commons.wikimedia.org/wiki/File:Cenote_Dzitnup,_Yucatan_2010.jpg" },
+    { author: "Sharon Hahn Darlin", title: "Cenote Pool Uinic, Homún", href: "https://commons.wikimedia.org/wiki/File:Cenote_Pool_Uinic,_Homun,_Yucatan,_Mexico_-_04.jpg" },
+    { author: "Sharon Hahn Darlin", title: "Cenote Santa Cruz, Homún", href: "https://commons.wikimedia.org/wiki/File:Cenote_Santa_Cruz,_Homun,_Yucatan,_Mexico,_Abril_2021_-_03.jpg" },
+    { author: "Paul Comstock", title: "Cenote Zací, Valladolid", href: "https://commons.wikimedia.org/wiki/File:Cenote_Zac%C3%AD,_Valladolid_de_Yucatan_2009.jpg" }
+];
+export const YUCATAN_PHOTO_LICENSE = { label: "CC BY 2.0", href: "https://creativecommons.org/licenses/by/2.0/" };

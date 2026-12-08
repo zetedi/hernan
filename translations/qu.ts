@@ -23,7 +23,8 @@ export const quTranslations: TranslationData = {
         viewFlyer: "Flyer Qhaway",
         duration: "Unay",
         service: "Hampi",
-        dailyJourney: "Sapa P'unchay Puriy"
+        dailyJourney: "Sapa P'unchay Puriy",
+        dates: "P'unchaykuna"
       },
       nav: { 
         home: "Qallariy", 
@@ -39,7 +40,15 @@ export const quTranslations: TranslationData = {
         cta: "Hampi Raymita Waqaychay",
         retreatTeaser: { label: "Willka T'aqakuy", title: "2 P'unchay T'aqakuy", location: "Pisac & Kinsacocha" },
         ausangateTeaser: { label: "Hanaq Pachaman Astawan Qaylla", title: "Ausangate 3 P'unchay", date: "Tapukuy" },
-        costaRicaTeaser: { label: "Hatun Puriy", title: "Costa Rica Puriy", date: "3 Oct - 14 Oct, 2026" }
+        eyebrow: "Hernan Ccolque · Qhichwa Wachumero",
+        yucatanTeaser: {
+          label: "Musuq · Hatun Huñunakuy",
+          title: "Yucatán: Ukhu Mayukuna",
+          description: "Wachumawan puriy, Maya runakunaq willka cenotenkunaman, maypichus pakasqa mayukuna ch'uyata lluqsimun.",
+          location: "Yucatán, México",
+          date: "P'unchaykuna willasqa kanqa",
+          cta: "Puriyta Qhaway"
+        }
       },
       benefits: {
         title: "Wachumaq Kallpan",
@@ -102,7 +111,42 @@ export const quTranslations: TranslationData = {
               details: { duration: "Sapaq", location: "Wayna Wasi", groupSize: "1 Runa" }
           }
         ],
-        ausangateCta: { title: "Costa Rica: Willka Puriy", description: "Duchí urqupi ukhu puriy, phaqchakunawan, urqu raymikunawan.", button: "Puriyta Qhaway" }
+        ausangateCta: { title: "Yucatán: Ukhu Mayukuna", description: "Wachumawan huñunakuy Maya hallp'api, willka cenotekunaq qayllanpi, maypichus pakasqa mayukuna ch'uyata lluqsimun.", button: "Puriyta Qhaway" }
+      },
+      yucatan: {
+        title: "Yucatán: Ukhu Mayukuna",
+        subtitle: "Yucatán, México · Hatun Huñunakuy",
+        intro: "Don Hernanqa Andespa Wachuma hampinta Maya hallp'aman apan. Chaypiqa manan hallp'a patapi mayukuna kanchu: yakuqa tutayaqpi purin, ch'uya cenotekunapitaq lluqsimun. Kayman hamunchik ukhu mayunchikkunawan tinkunapaq.",
+        description: [
+            "Yucatánqa manan huk hallp'akuna hinachu. Para yakuqa rumi ukhuman yaykun, chakinchik uranta purin, hatun mach'aykunapi.",
+            "Maypichus mach'aypa qatan urmaykun, chaypi pakasqa yaku hanaq pachata qhawan. Chaykunan cenotekuna: ch'uya, k'anchaq qochakuna. Maya runakuna willkata hina yupaycharqanku.",
+            "Kay huñunakuypi Andespa Wachuma yachaynin Maya hallp'aq yakunwan tinkun. Hernanpa pusasqan, hampiwan yaku qayllapi tiyasun, sunqunchik ukhupi puriq yakuta uyarinapaq."
+        ],
+        details: { location: "Yucatán, México", capacity: "Pisi Huñu", dates: "Willasqa kanqa" },
+        cta: "Mink'ayta Mañakuy",
+        visionTitle: "Pakasqa Yakuq Waqyakuynin",
+        visionText: "Imaynan Yucatánpi mayukuna mana rikusqa purinku, ch'uyatataq lluqsimunku, hinallataq sapankanchikpi pakasqa yakukuna kan: yuyaykuna, llakikuna, kallpakuna. Wachumaqa chay yakuta k'anchayman lluqsichin.",
+        themeValue: "Ukhu mayunchikkuna",
+        landTitle: "Hallp'aq Willakuynin",
+        land: [
+            { title: "Hanaq Pacha Hallp'ata Tupaykurqan", text: "Suqta chunka suqtayuq hunu wata ñawpaqta, hanaq pachamanta huk hatun rumi kayman urmaykurqan, Chicxulub llaqta qayllapi. Chaywan dinosauriokunaq pachan tukukurqan, kunan kawsaypaqtaq ñan kicharikurqan. Chay kallpaqa kunankamapas kay hallp'api kawsan: tukukuypa, musuq qallariypa tiyanan." },
+            { title: "Mana Intiyuq Mayukuna", text: "Kaypiqa manan hallp'a patapi mayukuna kanchu. Para yakuqa rumi ukhunta ch'uyanchakuspa uraykun, ukhu mayukunapitaq huñukun, mama qochaman chayanankama. Yaqa llapan misk'i yaku hallp'a ukhupi kawsan, ch'inlla, tutayaqpi." },
+            { title: "Cenotekuna: Willka Punkukuna", text: "Maypichus rumi urmaykun, chaypi ukhu mayukuna cenote hina lluqsimunku. Maya simipi ts'onot nisqa. Waranqa waranqa cenotekuna kan. Maya runakunapaqqa Chaac para nunaq wasin karqan, Xibalbá ukhu pachaman punkupas. Chay yakukunaman mañakuykunata, haywakuykunata qurqanku." }
+        ],
+        intentionTitle: "Ukhu Mayunchikkuna",
+        intention: [
+            "Sapankanchik pakasqa yakukunata apanchik: mana lluqsichisqa sunqu nanaykuna, ñawpa machulanchikkunaq yuyaynin, yuyaymanta aswan ukhu yachay. Mana rikusqa purinku, ichaqa kawsayninchikta llapanta ruwanku.",
+            "Wachumaqa sunqu hampin. Raymipi, cenote qayllanchikpi kaqtin, rirpu hina, yachachiq hina, tutayaqpi puriq yaku lluqsimuyta atin. Kay yaku hina, sapa kutin aswan ch'uyata chayamun.",
+            "Andespipas pukyukuna, qochakuna, mach'aykuna Ukhu Pachaman punkukuna hina yupaychasqa kanku. Kay puriyqa iskay ñawpa yachaykunaq tinkuyninmi, yakuta uyarinapaq."
+        ],
+        journeyTitle: "Puriyninchik",
+        journey: [
+            { title: "Chayay", text: "Hallp'ata, yakuta, Maya ñawpa runakunata napaykuspa qallarisun: t'ikakunawan, mañakuywan, huñunakuspa." },
+            { title: "Uraykuy", text: "P'unchay Wachuma raymi, Hernanpa pusasqan, cenoteq ch'in yakunpa qayllanpi. Llamp'ullawan ukhuman riy." },
+            { title: "Lluqsimuy", text: "Yakupi kay, samay, rimanakuy, chaskisqanchikta wasinchikman, sapa p'unchay kawsayninchikman apananchikpaq." }
+        ],
+        programNote: "P'unchaykuna, tiyana, llapan ruwanakuna pisi p'unchaymanta willasqa kanqa. Qillqamuwayku, ñawpaqta yachanaykipaq.",
+        photosLabel: "Rikch'akuna"
       },
       costaRica: {
           title: "Costa Rica: 3-P'unchay T'aqakuy",

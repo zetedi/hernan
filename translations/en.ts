@@ -21,7 +21,8 @@ export const enTranslations: TranslationData = {
         viewFlyer: "View Event Flyer",
         duration: "Duration",
         service: "Service",
-        dailyJourney: "Daily Journey"
+        dailyJourney: "Daily Journey",
+        dates: "Dates"
     },
     flyer: {
       highlights: "Key Dates",
@@ -39,7 +40,15 @@ export const enTranslations: TranslationData = {
       cta: "Book a Ceremony",
       retreatTeaser: { label: "Sacred Immersion", title: "2 Day Retreat", location: "Pisac & Kinsacocha" },
       ausangateTeaser: { label: "Closer to the Sky", title: "Ausangate 3 Days", date: "Flexible Dates" },
-      costaRicaTeaser: { label: "Special Event", title: "Costa Rica Pilgrimage", date: "Oct 3 - Oct 14, 2026" }
+      eyebrow: "Hernan Ccolque · Quechua Wachumero",
+      yucatanTeaser: {
+        label: "New · Special Gathering",
+        title: "Yucatán: The Underground Rivers",
+        description: "A Wachuma journey to the sacred cenotes of the Maya, where hidden rivers rise crystal clear.",
+        location: "Yucatán, Mexico",
+        date: "Dates to be announced",
+        cta: "Discover the journey"
+      }
     },
     benefits: {
       title: "The Power of Wachuma",
@@ -114,9 +123,9 @@ export const enTranslations: TranslationData = {
         }
       ],
       ausangateCta: { 
-          title: "Costa Rica: Sacred Pilgrimage", 
-          description: "Deep immersion in El Duchí with tribal visits, waterfall walks, and special mountain ceremonies.", 
-          button: "View Pilgrimage" 
+          title: "Yucatán: The Underground Rivers", 
+          description: "A Wachuma gathering in the land of the Maya, beside the sacred cenotes where hidden rivers rise crystal clear.", 
+          button: "View the Journey" 
       }
     },
     ausangate: {
@@ -201,6 +210,41 @@ export const enTranslations: TranslationData = {
             { day: "Oct 7th", title: "Sacred Waterfall Walk", description: "Sacred Walk to waterfall at a private nature sanctuary bordering Costa Rica’s largest national reserve. San Gerardo de Rivas." },
             { day: "Oct 9th", title: "View Point Celebration", description: "Lunar Celebration and Sacred Walk to vista point at a private protected land of spiritual significance guided by a local guardian. Sendero Gigante, San Jose de Rivas." }
         ]
+    },
+    yucatan: {
+        title: "Yucatán: The Underground Rivers",
+        subtitle: "Yucatán, Mexico · Special Gathering",
+        intro: "Don Hernan carries the Wachuma medicine of the Andes to the land of the Maya: a peninsula with no rivers above ground, where all the water flows in darkness and rises as crystal-clear cenotes. We come here to meet our own underground rivers.",
+        description: [
+            "The Yucatán is unlike anywhere else on Earth. You can walk across it and never cross a river. The rain sinks straight through the limestone and travels beneath your feet, through one of the largest networks of flooded caves on the planet.",
+            "Where the roof of a cave gives way, the hidden water opens to the sky. These are the cenotes: still, luminous pools that the Maya honoured as sacred, and that hold a deep quiet to this day.",
+            "In this gathering the high-mountain tradition of Wachuma meets the waters of the Maya lowlands. Guided by Hernan, we sit with the medicine beside these waters and listen for what flows beneath our own surface."
+        ],
+        details: { location: "Yucatán, Mexico", capacity: "Small group", dates: "To be announced" },
+        cta: "Request Invitation",
+        visionTitle: "The Call of the Hidden Water",
+        visionText: "Just as the rivers of the Yucatán run unseen and surface clear, there are currents within each of us, memories, griefs and gifts, waiting for an opening. Wachuma is the medicine that lets them rise into the light.",
+        themeValue: "Our underground rivers",
+        landTitle: "The Story of the Land",
+        land: [
+            { title: "Where the Sky Touched the Earth", text: "Sixty-six million years ago an asteroid struck here, near what is now the town of Chicxulub on the northern coast. The impact ended the age of the dinosaurs and opened the way for the life we know, our own included. The crater still lies buried beneath the peninsula, and many feel its force in the land: a place of endings and of powerful new beginnings." },
+            { title: "Rivers Without Daylight", text: "There are no rivers on the surface here. Rainwater filters down through the porous limestone and gathers into underground rivers that run through flooded caves, some of the longest on Earth, until they reach the sea. Nearly all of the land's fresh water lives below ground, moving quietly in the dark." },
+            { title: "Cenotes: Doors to the Sacred", text: "Where the stone collapses, the underground rivers surface as cenotes, from the Maya word ts'onot. Thousands of them dot the peninsula, and a great ring of them traces the buried rim of the crater itself. For the Maya they were the dwelling of Chaac, the spirit of rain, and gateways to Xibalba, the world below. Cities rose beside them, and prayers and offerings were given to their waters." }
+        ],
+        intentionTitle: "Our Own Underground Rivers",
+        intention: [
+            "Each of us carries hidden waters: feelings we never let surface, the memories of our ancestors, a knowing that runs deeper than thought. Most of the time they flow unseen, yet they shape the whole landscape of our lives.",
+            "Wachuma is a medicine of the heart. In ceremony, with the cenote beside us as mirror and teacher, what has been running in the dark can rise. Like the water here, it often arrives clearer than we expected.",
+            "In the Andes, too, springs, lakes and caves are honoured as doorways to Ukhu Pacha, the inner world. This journey is a meeting of two ancient ways of listening to the water."
+        ],
+        journeyTitle: "The Shape of the Journey",
+        journey: [
+            { title: "Arriving", text: "We begin by greeting the land, the water and the Maya ancestors who cared for them, with flowers, prayer and an opening circle." },
+            { title: "Descending", text: "A daytime Wachuma ceremony guided by Hernan, near the still water of a cenote. An invitation to go gently inward." },
+            { title: "Surfacing", text: "Time in the water, rest and a sharing circle, so that what was received can be carried home into daily life." }
+        ],
+        programNote: "Dates, venue and the full programme will be announced soon. Write to us to be among the first to know.",
+        photosLabel: "Photos"
     },
     retreat2Day: {
         title: "2 Day Retreat",

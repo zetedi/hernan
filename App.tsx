@@ -21,6 +21,7 @@ const Ausangate3Day = lazy(() => import('./components/Ausangate3Day').then(modul
 const Retreat2Day = lazy(() => import('./components/Retreat2Day').then(module => ({ default: module.Retreat2Day })));
 const Retreat1Day = lazy(() => import('./components/Retreat1Day').then(module => ({ default: module.Retreat1Day })));
 const CostaRica = lazy(() => import('./components/CostaRica').then(module => ({ default: module.CostaRica })));
+const Yucatan = lazy(() => import('./components/Yucatan').then(module => ({ default: module.Yucatan })));
 const JuchuyQosqo = lazy(() => import('./components/JuchuyQosqo').then(module => ({ default: module.JuchuyQosqo })));
 const FAQ = lazy(() => import('./components/FAQ').then(module => ({ default: module.FAQ })));
 const EventFlyer = lazy(() => import('./components/EventFlyer').then(module => ({ default: module.EventFlyer })));
@@ -99,6 +100,7 @@ const App: React.FC = () => {
                     t={t.hero} 
                     lang={currentLanguage} 
                     retreatPrice={t.services.items[0].price}
+                    servicesLabel={t.nav.services}
                 />
                 <Benefits t={t.benefits} />
                 <GoogleReviewsWidget />
@@ -122,6 +124,9 @@ const App: React.FC = () => {
             } />
             <Route path="/costa-rica-pilgrimage" element={
                 <CostaRica t={t.costaRicaPilgrimage as any} preparation={t.preparation} ui={t.ui} lang={currentLanguage} flyerEvent="costaRicaPilgrimage" contactPhone={t.footer.columns.contact.phone} />
+            } />
+            <Route path="/yucatan" element={
+                <Yucatan t={t.yucatan} preparation={t.preparation} ui={t.ui} contactPhone={t.footer.columns.contact.phone} />
             } />
             <Route path="/juchuy-qosqo" element={
                 <JuchuyQosqo t={t.juchuy} preparation={t.preparation} ui={t.ui} lang={currentLanguage} contactPhone={t.footer.columns.contact.phone} />

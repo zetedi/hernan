@@ -3,153 +3,198 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { TranslationData, Language } from '../types';
 import { IMAGES } from '../constants';
-import { Calendar, ChevronDown, Palmtree, Flower } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Calendar, ChevronDown, Flower, MapPin } from 'lucide-react';
 
 interface HeroProps {
   t: TranslationData['hero'];
   lang?: Language;
   retreatPrice?: string;
+  servicesLabel?: string;
 }
 
-export const Hero: React.FC<HeroProps> = ({ t, lang, retreatPrice }) => {
-  // Shared card classes - Reverted to border-2, stronger shadow
-  const cardClasses = "w-full h-48 relative rounded-xl overflow-hidden shadow-[0_0_25px_rgba(255,255,255,0.25)] border-2 border-white bg-black/50 group cursor-pointer block hover:border-pacha-gold/60 hover:shadow-[0_0_30px_rgba(232,185,35,0.4)] transition-all duration-300";
+// Shared card styling: a fine light border and a soft, deep shadow
+const cardClasses =
+  "group relative block overflow-hidden rounded-2xl border border-white/40 bg-pacha-stone " +
+  "shadow-[0_20px_45px_-15px_rgba(0,0,0,0.7)] transition-all duration-500 " +
+  "hover:-translate-y-1 hover:border-pacha-gold/80 hover:shadow-[0_24px_50px_-15px_rgba(232,185,35,0.35)] " +
+  "focus:outline-none focus-visible:ring-2 focus-visible:ring-pacha-gold";
+
+const imageClasses =
+  "absolute inset-0 h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105";
+
+interface TeaserCardProps {
+  to: string;
+  image: string;
+  alt: string;
+  label: string;
+  title: string;
+  meta: string;
+  icon: React.ReactNode;
+  badge?: string;
+}
+
+const TeaserCard: React.FC<TeaserCardProps> = ({ to, image, alt, label, title, meta, icon, badge }) => (
+  <Link to={to} className={`${cardClasses} h-56`}>
+    <img
+      src={image}
+      onError={(e) => { e.currentTarget.src = IMAGES.hero; }}
+      alt={alt}
+      className={imageClasses}
+    />
+    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/5" />
+
+    <span className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-black/25 text-white backdrop-blur-sm transition-all duration-500 group-hover:border-pacha-gold group-hover:bg-pacha-gold group-hover:text-pacha-stone">
+      <ArrowUpRight className="h-4 w-4" />
+    </span>
+
+    <div className="absolute inset-x-0 bottom-0 p-5 text-left">
+      <span className="block text-[10px] font-bold uppercase tracking-[0.28em] text-pacha-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
+        {label}
+      </span>
+      <h3 className="mt-1 font-serif text-3xl font-bold leading-none text-white drop-shadow-lg">
+        {title}
+      </h3>
+      <div className="mt-3 flex items-center justify-between gap-3">
+        <span className="flex items-center gap-2 text-xs tracking-wide text-white/80">
+          {icon}
+          {meta}
+        </span>
+        {badge && (
+          <span className="rounded-full border border-pacha-gold/60 px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.2em] text-pacha-gold">
+            {badge}
+          </span>
+        )}
+      </div>
+    </div>
+  </Link>
+);
+
+export const Hero: React.FC<HeroProps> = ({ t, retreatPrice, servicesLabel }) => {
+  const y = t.yucatanTeaser;
 
   return (
-    <section id="hero" className="relative min-h-screen flex flex-col justify-center overflow-hidden pt-32 pb-16 md:pt-40 md:pb-24">
+    <section id="hero" className="relative flex min-h-screen flex-col justify-center overflow-hidden pt-32 pb-20 md:pt-44 md:pb-28">
       {/* Background Image - Parallax (Disabled on Mobile) */}
-      <div 
-        className="absolute inset-0 z-0 bg-cover bg-[center_25%] md:bg-center bg-scroll md:bg-fixed bg-no-repeat"
+      <div
+        className="absolute inset-0 z-0 bg-cover bg-[center_25%] bg-scroll bg-no-repeat md:bg-fixed md:bg-center"
         style={{ backgroundImage: `url(${IMAGES.hero})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-pacha-stone" />
+        <div className="absolute inset-0 bg-gradient-to-b from-pacha-stone/75 via-black/35 to-pacha-stone" />
       </div>
 
-      {/* Content */}
-      <div className="relative z-10 text-center px-4 max-w-6xl mx-auto w-full my-auto">
-        
-        {/* Text Container */}
-        <div className="max-w-4xl mx-auto w-full mb-12">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 font-serif tracking-wide drop-shadow-lg">
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6">
+
+        {/* Headline */}
+        <header className="mx-auto mb-12 max-w-4xl text-center md:mb-16">
+          <p className="mb-5 flex animate-fade-up items-center justify-center gap-4 text-[11px] font-bold uppercase tracking-[0.2em] text-pacha-gold sm:text-xs sm:tracking-[0.32em]">
+            <span className="hidden h-px w-10 bg-pacha-gold/60 sm:block" />
+            {t.eyebrow}
+            <span className="hidden h-px w-10 bg-pacha-gold/60 sm:block" />
+          </p>
+          <h1 className="animate-fade-up font-serif text-5xl font-bold leading-[0.95] text-white drop-shadow-lg [animation-delay:120ms] [text-wrap:balance] md:text-7xl">
             {t.title}
           </h1>
-          <p className="text-lg md:text-2xl text-gray-200 mb-6 font-light tracking-wider drop-shadow-md">
+          <p className="mx-auto mt-6 max-w-2xl animate-fade-up text-lg font-light leading-relaxed text-white/85 [animation-delay:240ms] md:text-xl">
             {t.subtitle}
           </p>
-        </div>
-
-        {/* Media Container: 2x2 Grid */}
-        <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-          
-          {/* 1. Costa Rica Teaser (Moved First) */}
-          <Link 
-            to="/costa-rica-pilgrimage"
-            className={cardClasses}
-          >
-            <img 
-                src={IMAGES.crbg2} 
-                onError={(e) => { e.currentTarget.src = IMAGES.hero; }}
-                alt="Costa Rica" 
-                className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105 transition-transform"
-            />
-            <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
-            <div className="absolute inset-0 flex flex-col items-center justify-center p-4">
-                <span className="text-pacha-leaf font-bold uppercase tracking-[0.2em] text-xs mb-2 bg-black/40 px-2 py-1 rounded-full border border-pacha-leaf/50 backdrop-blur-sm">
-                    {t.costaRicaTeaser?.label || "Special Event"}
-                </span>
-                <h3 className="text-white font-serif text-3xl drop-shadow-xl font-bold tracking-wide mb-2">
-                    {t.costaRicaTeaser?.title || "Costa Rica Pilgrimage"}
-                </h3>
-                 <div className="flex items-center gap-2 text-white/90 bg-black/30 px-3 py-1 rounded-md backdrop-blur-sm">
-                    <Palmtree className="w-4 h-4 text-pacha-leaf" />
-                    <span className="font-light tracking-wide text-xs">{t.costaRicaTeaser?.date || "Coming Soon"}</span>
-                 </div>
-            </div>
-          </Link>
-
-          {/* 2. 2 Day Retreat Card */}
-          <Link 
-            to="/retreat-2day"
-            className={cardClasses}
-          >
-            <img 
-                src={IMAGES.mayra} 
-                onError={(e) => { e.currentTarget.src = IMAGES.hero; }}
-                alt="2 Day Retreat" 
-                className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105 transition-transform"
-            />
-            <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
-            <div className="absolute inset-0 flex flex-col items-center justify-center p-4">
-                <span className="text-white font-bold uppercase tracking-[0.2em] text-xs mb-2 bg-black/40 px-2 py-1 rounded-full border border-white/30 backdrop-blur-sm">
-                    {t.retreatTeaser.label}
-                </span>
-                <h3 className="text-white font-serif text-3xl drop-shadow-xl font-bold tracking-wide mb-2">
-                    {t.retreatTeaser.title}
-                </h3>
-                 <div className="flex items-center gap-2 text-white/90 bg-black/30 px-3 py-1 rounded-md backdrop-blur-sm">
-                    <Flower className="w-4 h-4 text-white" />
-                    <span className="font-light tracking-wide text-xs">{t.retreatTeaser.location}</span>
-                 </div>
-            </div>
-            {/* Price Badge */}
-            {retreatPrice && (
-                <div className="absolute bottom-3 right-3 bg-pacha-gold/90 text-pacha-stone text-xs font-bold px-3 py-1 rounded-full shadow-lg backdrop-blur-sm z-20 border border-white/20">
-                    {retreatPrice}
-                </div>
+          <div className="mt-9 flex animate-fade-up flex-col items-center justify-center gap-4 [animation-delay:360ms] sm:flex-row">
+            <Link
+              to="/contact"
+              className="inline-flex items-center justify-center rounded-full bg-pacha-gold px-9 py-3.5 text-sm font-bold uppercase tracking-[0.2em] text-pacha-stone shadow-xl transition-all duration-300 hover:bg-[#f0c63f] hover:shadow-[0_10px_30px_rgba(232,185,35,0.35)]"
+            >
+              {t.cta}
+            </Link>
+            {servicesLabel && (
+              <Link
+                to="/services"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/50 px-9 py-3.5 text-sm font-bold uppercase tracking-[0.2em] text-white backdrop-blur-sm transition-all duration-300 hover:border-white hover:bg-white/10"
+              >
+                {servicesLabel}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
             )}
-          </Link>
+          </div>
+        </header>
 
-          {/* 3. Ausangate 3-Day Teaser (Moved to third position) */}
-          <Link 
-            to="/ausangate-3day"
-            className={cardClasses}
-          >
-            <img 
-                src={IMAGES.ausangate3} 
-                alt="Ausangate Full Moon" 
-                className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105 transition-transform"
-            />
-            <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
-            <div className="absolute inset-0 flex flex-col items-center justify-center p-4">
-                <span className="text-pacha-gold font-bold uppercase tracking-[0.2em] text-xs mb-2 bg-black/40 px-2 py-1 rounded-full border border-pacha-gold/50 backdrop-blur-sm">
-                    {t.ausangateTeaser.label}
-                </span>
-                <h3 className="text-white font-serif text-3xl drop-shadow-xl font-bold tracking-wide mb-2">
-                    {t.ausangateTeaser.title}
-                </h3>
-                 <div className="flex items-center gap-2 text-white/90 bg-black/30 px-3 py-1 rounded-md backdrop-blur-sm">
-                    <Calendar className="w-4 h-4 text-pacha-gold" />
-                    <span className="font-light tracking-wide text-xs">{t.ausangateTeaser.date}</span>
-                 </div>
+        {/* Featured: Yucatán gathering */}
+        <Link
+          to="/yucatan"
+          className={`${cardClasses} mb-5 flex min-h-[21rem] animate-fade-up items-end [animation-delay:480ms] md:mb-6 md:min-h-[22rem] md:items-center`}
+        >
+          <img
+            src={IMAGES.cenote1}
+            onError={(e) => { e.currentTarget.src = IMAGES.hero; }}
+            alt={y.title}
+            className={`${imageClasses} object-[center_88%]`}
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10 md:bg-gradient-to-r md:from-black/85 md:via-black/35 md:to-transparent" />
+
+          <div className="relative z-10 max-w-xl p-6 text-left sm:p-8 md:p-12">
+            <span className="inline-block rounded-full border border-pacha-water/60 bg-black/30 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.28em] text-pacha-water backdrop-blur-sm">
+              {y.label}
+            </span>
+            <h2 className="mt-4 font-serif text-4xl font-bold leading-none text-white drop-shadow-lg md:text-5xl">
+              {y.title}
+            </h2>
+            <p className="mt-3 text-base font-light leading-relaxed text-white/85 md:text-lg">
+              {y.description}
+            </p>
+            <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs tracking-wide text-white/80">
+              <span className="flex items-center gap-2">
+                <MapPin className="h-4 w-4 text-pacha-water" />
+                {y.location}
+              </span>
+              <span className="flex items-center gap-2">
+                <Calendar className="h-4 w-4 text-pacha-water" />
+                {y.date}
+              </span>
             </div>
-          </Link>
+            <span className="mt-6 inline-flex items-center gap-2 border-b border-pacha-gold/60 pb-1 text-xs font-bold uppercase tracking-[0.22em] text-pacha-gold transition-all duration-300 group-hover:gap-3 group-hover:border-pacha-gold">
+              {y.cta}
+              <ArrowRight className="h-4 w-4" />
+            </span>
+          </div>
+        </Link>
 
-          {/* 4. YouTube Video */}
-          <div className={cardClasses}>
-            <iframe 
-              className="absolute top-0 left-0 w-full h-full"
-              src="https://www.youtube.com/embed/yfB7mFZmvNs?rel=0" 
+        {/* Ongoing offerings */}
+        <div className="grid animate-fade-up grid-cols-1 gap-5 [animation-delay:600ms] sm:grid-cols-2 md:gap-6 lg:grid-cols-3">
+          <TeaserCard
+            to="/retreat-2day"
+            image={IMAGES.mayra}
+            alt={t.retreatTeaser.title}
+            label={t.retreatTeaser.label}
+            title={t.retreatTeaser.title}
+            meta={t.retreatTeaser.location}
+            icon={<Flower className="h-4 w-4 text-pacha-gold" />}
+            badge={retreatPrice}
+          />
+
+          <TeaserCard
+            to="/ausangate-3day"
+            image={IMAGES.ausangate3}
+            alt={t.ausangateTeaser.title}
+            label={t.ausangateTeaser.label}
+            title={t.ausangateTeaser.title}
+            meta={t.ausangateTeaser.date}
+            icon={<Calendar className="h-4 w-4 text-pacha-gold" />}
+          />
+
+          {/* YouTube Video */}
+          <div className={`${cardClasses} h-56 sm:col-span-2 lg:col-span-1`}>
+            <iframe
+              className="absolute left-0 top-0 h-full w-full"
+              src="https://www.youtube.com/embed/yfB7mFZmvNs?rel=0"
               title="Hernan Wachuma Ceremony"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
             ></iframe>
           </div>
-
-        </div>
-        
-        <div>
-          <Link 
-            to="/contact"
-            className="inline-block bg-pacha-gold hover:bg-[#b08d48] text-pacha-stone font-bold py-4 px-10 rounded-full transition-all duration-300 transform hover:scale-105 shadow-xl uppercase tracking-widest text-sm"
-          >
-            {t.cta}
-          </Link>
         </div>
       </div>
-      
+
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce hidden lg:block z-20">
-        <ChevronDown className="w-10 h-10 text-white/80 drop-shadow-md" />
+      <div className="absolute bottom-6 left-1/2 z-20 hidden -translate-x-1/2 transform animate-bounce lg:block">
+        <ChevronDown className="h-8 w-8 text-white/60 drop-shadow-md" />
       </div>
     </section>
   );

@@ -21,7 +21,18 @@
                 sand: '#E6DFD4',  // Alpaca Wool (Light stripes)
                 gold: '#E8B923',  // Inti Yellow (Border accent)
                 stone: '#26201B', // Dark Wool (Dark stripes)
+                water: '#7FCBD3', // Cenote Turquoise (Water accent)
               }
+            },
+            keyframes: {
+              'fade-in': { from: { opacity: '0' }, to: { opacity: '1' } },
+              'fade-up': { from: { opacity: '0', transform: 'translateY(18px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+              'fade-in-down': { from: { opacity: '0', transform: 'translateY(-8px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.9s ease-out both',
+              'fade-up': 'fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both',
+              'fade-in-down': 'fade-in-down 0.3s ease-out both',
             },
             fontFamily: {
               serif: ['Caveat', 'cursive'],
@@ -38,6 +49,21 @@
       }
       h1, h2, h3, h4, h5, h6 {
         font-family: 'Caveat', cursive;
+      }
+      html {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+      ::selection {
+        background: rgba(232, 185, 35, 0.35);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          animation-delay: 0ms !important;
+          transition-duration: 0.01ms !important;
+        }
       }
     </style>
   <script type="importmap">
